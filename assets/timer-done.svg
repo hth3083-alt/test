@@ -1,0 +1,17 @@
+<svg width="640" height="360" viewBox="0 0 640 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Timer complete</title>
+  <desc id="desc">A bright timer with celebratory shapes around it.</desc>
+  <rect width="640" height="360" rx="24" fill="#FFF1E7"/>
+  <path d="M86 278C128 210 191 176 275 176H365C449 176 512 210 554 278H86Z" fill="#F8D8C2"/>
+  <rect x="188" y="82" width="264" height="178" rx="28" fill="#FFFFFF"/>
+  <rect x="210" y="108" width="220" height="128" rx="18" fill="#FFF8F3" stroke="#D87A3A" stroke-width="6"/>
+  <path d="M292 74H348" stroke="#D87A3A" stroke-width="16" stroke-linecap="round"/>
+  <path d="M282 166L310 194L366 134" stroke="#1F7A6D" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M244 264H396" stroke="#1D2430" stroke-width="12" stroke-linecap="round"/>
+  <path d="M138 92L154 126L190 131L164 156L170 192L138 175L106 192L112 156L86 131L122 126L138 92Z" fill="#D87A3A"/>
+  <path d="M501 82L515 112L548 116L524 139L530 172L501 156L472 172L478 139L454 116L487 112L501 82Z" fill="#1F7A6D"/>
+  <circle cx="116" cy="244" r="14" fill="#1F7A6D" opacity=".85"/>
+  <circle cx="524" cy="246" r="14" fill="#D87A3A" opacity=".85"/>
+  <path d="M74 176L126 154" stroke="#1F7A6D" stroke-width="10" stroke-linecap="round"/>
+  <path d="M514 154L566 176" stroke="#D87A3A" stroke-width="10" stroke-linecap="round"/>
+</svg>

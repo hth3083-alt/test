@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>타이머</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="timer-shell" aria-label="타이머 앱">
+      <section class="timer-panel">
+        <div class="timer-topline">
+          <p class="eyebrow">Focus Timer</p>
+          <span class="status" id="statusText">대기 중</span>
+        </div>
+
+        <h1>타이머</h1>
+
+        <figure class="timer-art">
+          <img id="timerImage" src="assets/timer-ready.svg" alt="타이머 대기 이미지" />
+        </figure>
+
+        <div class="time-display" id="timeDisplay" aria-live="polite">05:00</div>
+
+        <div class="progress-track" aria-hidden="true">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+
+        <form class="time-form" id="timeForm">
+          <label>
+            <span>분</span>
+            <input id="minutesInput" type="number" min="0" max="999" value="5" inputmode="numeric" />
+          </label>
+          <label>
+            <span>초</span>
+            <input id="secondsInput" type="number" min="0" max="59" value="0" inputmode="numeric" />
+          </label>
+          <button class="icon-button" type="submit" title="시간 적용" aria-label="시간 적용">
+            <span aria-hidden="true">✓</span>
+          </button>
+        </form>
+
+        <div class="preset-grid" aria-label="빠른 시간 선택">
+          <button type="button" data-seconds="10">10초</button>
+          <button type="button" data-minutes="1">1분</button>
+          <button type="button" data-minutes="5">5분</button>
+          <button type="button" data-minutes="10">10분</button>
+          <button type="button" data-minutes="25">25분</button>
+        </div>
+
+        <div class="controls">
+          <button class="primary" id="startPauseButton" type="button">시작</button>
+          <button class="secondary" id="resetButton" type="button">리셋</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

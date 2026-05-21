@@ -1,0 +1,17 @@
+<svg width="640" height="360" viewBox="0 0 640 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Timer ready</title>
+  <desc id="desc">A calm desk with a timer waiting to start.</desc>
+  <rect width="640" height="360" rx="24" fill="#EEF7F5"/>
+  <path d="M88 270C124 209 184 178 268 178H372C456 178 516 209 552 270H88Z" fill="#D7ECE8"/>
+  <rect x="188" y="86" width="264" height="174" rx="28" fill="#FFFFFF"/>
+  <rect x="210" y="110" width="220" height="126" rx="18" fill="#FBFCFD" stroke="#D8DDE6" stroke-width="6"/>
+  <path d="M292 78H348" stroke="#1F7A6D" stroke-width="16" stroke-linecap="round"/>
+  <path d="M320 110V154" stroke="#1F7A6D" stroke-width="12" stroke-linecap="round"/>
+  <path d="M320 154L356 180" stroke="#D87A3A" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="320" cy="154" r="12" fill="#1F7A6D"/>
+  <path d="M244 264H396" stroke="#1D2430" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="160" cy="138" r="22" fill="#D87A3A" opacity=".78"/>
+  <circle cx="492" cy="112" r="16" fill="#1F7A6D" opacity=".72"/>
+  <path d="M118 232C148 218 179 218 210 232" stroke="#1F7A6D" stroke-width="10" stroke-linecap="round"/>
+  <path d="M430 232C461 218 492 218 522 232" stroke="#D87A3A" stroke-width="10" stroke-linecap="round"/>
+</svg>
